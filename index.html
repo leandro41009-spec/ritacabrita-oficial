@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Rita Cabrita | Site Oficial — Sertanejo Romântico</title>
+
+<meta name="description" content="Conheça Rita Cabrita, cantora sertaneja. Ouça Volta Pra Mim, Meu Amor, Momentos de Nós Dois e acompanhe seus lançamentos oficiais.">
+
+<meta name="theme-color" content="#090709">
+
+<meta property="og:title" content="Rita Cabrita | Site Oficial">
+<meta property="og:description" content="Sertanejo que fala ao coração. Conheça as músicas de Rita Cabrita.">
+<meta property="og:image" content="https://ritacabrita.com/banner.webp">
+<meta property="og:url" content="https://ritacabrita.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="canonical" href="https://ritacabrita.com/">
+
+<link rel="icon" href="logorita.webp" type="image/webp">
+
+<link rel="preload" as="image" href="banner.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--gold:#e4b75b;
+--lightgold:#ffdf99;
+--dark:#080709;
+--green:#1ed760;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:105px;
+}
+
+body{
+background:var(--dark);
+color:#fff;
+font-family:'Montserrat',Arial,sans-serif;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+img{
+display:block;
+max-width:100%;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 30px;
+}
+
+/* CABEÇALHO */
+
+header{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(0,0,0,.96);
+backdrop-filter:blur(18px);
+border-bottom:1px solid #d7aa4935;
+}
+
+.navbar{
+max-width:1350px;
+margin:auto;
+padding:8px 5%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo{
+width:85px;
+height:auto;
+transition:transform .3s;
+}
+
+.logo:hover{
+transform:scale(1.08);
+}
+
+.menu{
+display:flex;
+align-items:center;
+gap:35px;
+}
+
+.menu a{
+font-size:14px;
+font-weight:600;
+transition:.3s;
+}
+
+.menu a:hover{
+color:var(--gold);
+}
+
+.menu .spotify-link{
+color:#32e979;
+}
+
+/* BANNER PRINCIPAL */
+
+.hero{
+position:relative;
+width:100%;
+aspect-ratio:16/9;
+max-width:2000px;
+margin:auto;
+overflow:hidden;
+background:#100615;
+}
+
+.hero-photo{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(
+180deg,
+transparent 45%,
+rgba(4,2,6,.12) 65%,
+#080709 100%
+);
+pointer-events:none;
+}
+
+.hero-content{
+position:absolute;
+z-index:2;
+bottom:5%;
+left:2%;
+width:57%;
+text-align:center;
+padding:15px;
+}
+
+.hero h1{
+font-family:'Playfair Display',Georgia,serif;
+font-size:clamp(25px,2.8vw,49px);
+font-weight:600;
+font-style:italic;
+line-height:1.25;
+color:#fff3df;
+margin-bottom:25px;
+text-shadow:0 3px 14px #000;
+}
+
+.hero h1 span{
+color:var(--lightgold);
+}
+
+.hero-actions{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:22px;
+flex-wrap:wrap;
+}
+
+/* BOTÕES 3D PULSANTES */
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+position:relative;
+border-radius:60px;
+padding:18px 30px;
+font-family:'Montserrat',sans-serif;
+font-weight:800;
+font-size:14px;
+cursor:pointer;
+transition:transform .25s ease;
+border:1px solid #ffffff65;
+animation:pulse 2.5s ease-in-out infinite;
+}
+
+.btn-green{
+background:linear-gradient(
+180deg,
+#87ffb3 0%,
+#29eb71 38%,
+#16cd59 73%,
+#0ab546 100%
+);
+color:#031a0c;
+--depth:#087b32;
+--glow:#1ed76085;
+}
+
+.btn-gold{
+background:linear-gradient(
+180deg,
+#fff0b9,
+#eac066 45%,
+#c48d2d
+);
+color:#271801;
+--depth:#80520d;
+--glow:#e4b75b65;
+animation-delay:.7s;
+}
+
+.btn svg{
+width:24px;
+height:24px;
+flex-shrink:0;
+}
+
+@keyframes pulse{
+
+0%,100%{
+box-shadow:
+0 7px 0 var(--depth),
+0 14px 25px #0009,
+0 0 12px var(--glow),
+inset 0 2px 4px #ffffff80;
+}
+
+50%{
+box-shadow:
+0 7px 0 var(--depth),
+0 16px 30px #000b,
+0 0 32px var(--glow),
+0 0 48px var(--glow),
+inset 0 2px 4px #ffffff90;
+}
+
+}
+
+.btn:hover{
+transform:translateY(-4px) scale(1.04);
+filter:brightness(1.1);
+}
+
+.btn:active{
+transform:translateY(5px);
+animation:none;
+box-shadow:0 2px 0 var(--depth);
+}
+
+/* LANÇAMENTOS OFICIAIS */
+
+.releases{
+padding:90px 0 110px;
+background:
+radial-gradient(
+ellipse at top,
+#32113555,
+transparent 55%
+),
+#080709;
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:55px;
+}
+
+.eyebrow{
+font-size:12px;
+font-weight:700;
+letter-spacing:5px;
+text-transform:uppercase;
+color:var(--gold);
+line-height:1.8;
+}
+
+.section-heading h2{
+font-family:'Playfair Display',Georgia,serif;
+font-size:clamp(38px,5vw,65px);
+font-weight:700;
+line-height:1.15;
+margin:12px 0 20px;
+}
+
+.gold{
+background:linear-gradient(
+135deg,
+#fff1bd,
+#e7b95c,
+#ffdf97
+);
+background-clip:text;
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.section-heading p{
+max-width:600px;
+margin:auto;
+color:#c4bdc6;
+font-size:16px;
+line-height:1.8;
+}
+
+.divider{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+margin:25px auto;
+color:var(--gold);
+font-size:22px;
+}
+
+.divider::before,
+.divider::after{
+content:"";
+height:1px;
+width:85px;
+background:linear-gradient(
+90deg,
+transparent,
+#dfb452,
+transparent
+);
+}
+
+/* CARDS DAS MÚSICAS */
+
+.music-grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:42px;
+max-width:1000px;
+margin:auto;
+}
+
+.music-card{
+position:relative;
+overflow:hidden;
+border-radius:24px;
+background:linear-gradient(
+145deg,
+#1b1419,
+#100d12
+);
+border:1px solid #e4b75b45;
+text-align:center;
+box-shadow:0 18px 45px #0008;
+transition:.35s ease;
+min-width:0;
+}
+
+.music-card:hover{
+transform:translateY(-8px);
+border-color:#e4b75baa;
+box-shadow:
+0 20px 50px #000b,
+0 0 35px #e4b75b25;
+}
+
+.cover{
+display:block;
+position:relative;
+overflow:hidden;
+aspect-ratio:1;
+}
+
+.cover img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform .6s ease;
+}
+
+.music-card:hover .cover img{
+transform:scale(1.045);
+}
+
+.card-body{
+padding:28px 24px 38px;
+}
+
+.card-body h3{
+font-family:'Playfair Display',Georgia,serif;
+font-size:clamp(24px,2.4vw,31px);
+font-weight:700;
+line-height:1.25;
+margin-bottom:12px;
+}
+
+.artist-name{
+color:var(--gold);
+font-size:11px;
+font-weight:700;
+letter-spacing:3px;
+text-transform:uppercase;
+margin-bottom:25px;
+}
+
+.player{
+width:100%;
+height:80px;
+border:0;
+display:block;
+border-radius:12px;
+margin-bottom:28px;
+background:#181818;
+}
+
+.music-card:nth-child(2) .btn{
+animation-delay:.8s;
+}
+
+/* SOBRE A CANTORA */
+
+.about{
+padding:105px 0;
+background:
+radial-gradient(
+ellipse at right,
+#45203145,
+transparent 65%
+),
+#0e0a0e;
+border-top:1px solid #e4b75b18;
+border-bottom:1px solid #e4b75b18;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:75px;
+}
+
+.about-image{
+position:relative;
+padding:10px;
+border:1px solid #d8a84b65;
+border-radius:25px;
+box-shadow:0 0 45px #d8a84b12;
+}
+
+.about-image img{
+width:100%;
+border-radius:18px;
+box-shadow:0 20px 50px #0009;
+}
+
+.about-text h2{
+font-family:'Playfair Display',Georgia,serif;
+font-size:clamp(40px,5vw,65px);
+margin:14px 0 25px;
+line-height:1.1;
+}
+
+.about-text p{
+color:#cfc7cf;
+font-size:17px;
+line-height:1.95;
+margin-bottom:22px;
+}
+
+.about-text .quote{
+font-family:'Playfair Display',Georgia,serif;
+font-size:27px;
+font-style:italic;
+color:var(--lightgold);
+line-height:1.5;
+margin:28px 0 36px;
+}
+
+/* SEGUIR NO SPOTIFY */
+
+.follow{
+text-align:center;
+padding:105px 25px;
+background:
+radial-gradient(
+ellipse at center,
+#45134855,
+transparent 70%
+),
+#080709;
+}
+
+.follow h2{
+font-family:'Playfair Display',Georgia,serif;
+font-size:clamp(36px,5vw,58px);
+line-height:1.2;
+margin:15px 0 20px;
+}
+
+.follow p{
+color:#c9c2cd;
+font-size:17px;
+line-height:1.8;
+max-width:580px;
+margin:0 auto 35px;
+}
+
+/* RODAPÉ */
+
+footer{
+background:#000;
+padding:50px 20px;
+text-align:center;
+border-top:1px solid #d3a64d30;
+}
+
+.footer-logo{
+width:135px;
+margin:0 auto 28px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+font-size:13px;
+font-weight:600;
+color:#d9b971;
+margin-bottom:28px;
+}
+
+.footer-links a:hover{
+color:white;
+}
+
+footer p{
+font-size:12px;
+color:#a098a0;
+line-height:1.8;
+}
+
+a:focus-visible{
+outline:3px solid #ffdf99;
+outline-offset:6px;
+}
+
+/* TABLETS */
+
+@media(max-width:1100px){
+
+.hero-content{
+bottom:3%;
+left:0;
+width:60%;
+padding:10px;
+}
+
+.hero h1{
+font-size:27px;
+margin-bottom:18px;
+}
+
+.hero-actions{
+gap:16px;
+}
+
+.btn{
+font-size:13px;
+padding:15px 20px;
+}
+
+.music-grid{
+gap:25px;
+}
+
+.about-grid{
+gap:40px;
+}
+
+.about-text p{
+font-size:15px;
+}
+
+}
+
+/* CELULARES */
+
+@media(max-width:850px){
+
+html{
+scroll-padding-top:86px;
+}
+
+.container{
+padding:0 18px;
+}
+
+.navbar{
+padding:8px 4%;
+}
+
+.logo{
+width:65px;
+}
+
+.menu{
+gap:17px;
+}
+
+.menu a{
+font-size:12px;
+}
+
+.menu .spotify-link{
+display:none;
+}
+
+.hero{
+aspect-ratio:auto;
+display:block;
+background:#080709;
+}
+
+.hero-photo{
+position:relative;
+width:100%;
+height:auto;
+object-fit:contain;
+}
+
+.hero::after{
+display:none;
+}
+
+.hero-content{
+position:relative;
+inset:auto;
+width:100%;
+padding:30px 18px 50px;
+background:linear-gradient(
+180deg,
+#180b1e,
+#080709
+);
+}
+
+.hero h1{
+font-size:32px;
+line-height:1.3;
+margin-bottom:30px;
+}
+
+.hero-actions{
+flex-direction:column;
+gap:24px;
+}
+
+.hero-actions .btn{
+width:min(285px,95%);
+}
+
+.btn{
+font-size:14px;
+padding:17px 26px;
+}
+
+.releases{
+padding:45px 0 75px;
+}
+
+.section-heading{
+margin-bottom:35px;
+}
+
+.section-heading h2{
+font-size:38px;
+}
+
+.section-heading p{
+font-size:14px;
+}
+
+.eyebrow{
+font-size:10px;
+letter-spacing:3px;
+}
+
+.music-grid{
+grid-template-columns:1fr;
+gap:35px;
+}
+
+.music-card{
+max-width:460px;
+width:100%;
+margin:auto;
+}
+
+.card-body{
+padding:25px 15px 35px;
+}
+
+.card-body h3{
+font-size:26px;
+}
+
+.about{
+padding:70px 0;
+}
+
+.about-grid{
+grid-template-columns:1fr;
+gap:40px;
+text-align:center;
+}
+
+.about-image{
+max-width:450px;
+margin:auto;
+}
+
+.about-text h2{
+font-size:44px;
+}
+
+.about-text p{
+font-size:16px;
+line-height:1.85;
+}
+
+.about-text .quote{
+font-size:24px;
+}
+
+.follow{
+padding:75px 20px;
+}
+
+.follow p{
+font-size:15px;
+}
+
+.footer-logo{
+width:115px;
+}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+*{
+animation:none !important;
+transition:none !important;
+scroll-behavior:auto !important;
+}
+
+.btn{
+box-shadow:
+0 7px 0 var(--depth),
+0 10px 25px var(--glow);
+}
+
+}
+
+</style>
+
+</head>
+
+<body id="inicio">
+
+<!-- ÍCONE SPOTIFY -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+width="0" height="0"
+style="position:absolute"
+aria-hidden="true">
+
+<symbol id="spotify" viewBox="0 0 24 24">
+
+<circle cx="12" cy="12" r="12"
+fill="currentColor"/>
+
+<g fill="none"
+stroke="#25e86b"
+stroke-linecap="round">
+
+<path d="M5 8 Q12 6 19 9"
+stroke-width="2.2"/>
+
+<path d="M6 12 Q12 10 18 13"
+stroke-width="1.9"/>
+
+<path d="M7 16 Q12 14.5 17 17"
+stroke-width="1.6"/>
+
+</g>
+
+</symbol>
+
+</svg>
+
+<!-- CABEÇALHO -->
+
+<header>
+
+<div class="navbar">
+
+<a href="#inicio">
+
+<img
+src="logorita.webp"
+alt="Rita Cabrita"
+class="logo">
+
+</a>
+
+<nav class="menu">
+
+<a href="#inicio">Início</a>
+
+<a href="#musicas">Músicas</a>
+
+<a href="#sobre">Sobre</a>
+
+<a class="spotify-link"
+href="https://open.spotify.com/artist/31kKDDhL8mE6h644z6Kdab"
+target="_blank"
+rel="noopener noreferrer">
+
+Spotify
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<!-- BANNER PRINCIPAL -->
+
+<section class="hero">
+
+<img
+src="banner.webp"
+alt="Rita Cabrita cantando no palco"
+class="hero-photo"
+fetchpriority="high">
+
+<div class="hero-content">
+
+<h1>
+
+Sertanejo que fala
+<span>ao coração.</span>
+
+</h1>
+
+<div class="hero-actions">
+
+<a class="btn btn-green"
+href="https://open.spotify.com/artist/31kKDDhL8mE6h644z6Kdab"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg aria-hidden="true">
+<use href="#spotify"></use>
+</svg>
+
+Ouvir no Spotify
+
+</a>
+
+<a class="btn btn-gold"
+href="#musicas">
+
+Conheça as músicas ↓
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LANÇAMENTOS OFICIAIS -->
+
+<section class="releases" id="musicas">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">
+
+RITA CABRITA • MÚSICAS AUTORAIS
+
+</div>
+
+<h2>
+
+Lançamentos
+<span class="gold">Oficiais</span>
+
+</h2>
+
+<div class="divider">✦</div>
+
+<p>
+
+Histórias de amor, saudade e reencontros
+em forma de música.
+
+</p>
+
+</div>
+
+<div class="music-grid">
+
+<!-- MÚSICA 01 - VOLTA PRA MIM -->
+
+<article class="music-card">
+
+<a class="cover"
+href="https://open.spotify.com/album/19U8U4nYz8Sm0WQ9LZzPHi"
+target="_blank"
+rel="noopener noreferrer">
+
+<img
+src="voltapramim.webp"
+alt="Volta Pra Mim, Meu Amor — Rita Cabrita"
+loading="lazy">
+
+</a>
+
+<div class="card-body">
+
+<h3>Volta Pra Mim, Meu Amor</h3>
+
+<div class="artist-name">
+
+Rita Cabrita • Single
+
+</div>
+
+<iframe
+class="player"
+title="Ouvir Volta Pra Mim, Meu Amor"
+src="https://open.spotify.com/embed/album/19U8U4nYz8Sm0WQ9LZzPHi?utm_source=generator&theme=0"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+<a class="btn btn-green"
+href="https://open.spotify.com/album/19U8U4nYz8Sm0WQ9LZzPHi"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg aria-hidden="true">
+<use href="#spotify"></use>
+</svg>
+
+Ouvir no Spotify
+
+</a>
+
+</div>
+
+</article>
+
+<!-- MÚSICA 02 - MOMENTOS DE NÓS DOIS -->
+
+<article class="music-card">
+
+<a class="cover"
+href="https://open.spotify.com/album/6srO0Q5wWOu1w2kuOAbIQE"
+target="_blank"
+rel="noopener noreferrer">
+
+<img
+src="momentosdenosdois.webp"
+alt="Momentos de Nós Dois — Rita Cabrita"
+loading="lazy">
+
+</a>
+
+<div class="card-body">
+
+<h3>Momentos de Nós Dois</h3>
+
+<div class="artist-name">
+
+Rita Cabrita • Single
+
+</div>
+
+<iframe
+class="player"
+title="Ouvir Momentos de Nós Dois"
+src="https://open.spotify.com/embed/album/6srO0Q5wWOu1w2kuOAbIQE?utm_source=generator&theme=0"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+<a class="btn btn-green"
+href="https://open.spotify.com/album/6srO0Q5wWOu1w2kuOAbIQE"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg aria-hidden="true">
+<use href="#spotify"></use>
+</svg>
+
+Ouvir no Spotify
+
+</a>
+
+</div>
+
+</article>
+
+<!-- INSERIR FUTURAS MÚSICAS AQUI -->
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SOBRE RITA CABRITA -->
+
+<section class="about" id="sobre">
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img
+src="rita.webp.png"
+alt="Rita Cabrita com violão e chapéu sertanejo"
+loading="lazy">
+
+</div>
+
+<div class="about-text">
+
+<div class="eyebrow">
+
+CONHEÇA A CANTORA
+
+</div>
+
+<h2>
+
+Rita <span class="gold">Cabrita</span>
+
+</h2>
+
+<p>
+
+Tem saudade que aperta quando toca uma música.
+Tem lembrança que volta no primeiro acorde
+de um violão.
+
+</p>
+
+<p>
+
+É nesse encontro entre amor e saudade que
+Rita Cabrita apresenta seu sertanejo romântico,
+com músicas autorais que falam de paixões,
+despedidas e da vontade de viver tudo outra vez.
+
+</p>
+
+<p>
+
+Cada canção é um convite para lembrar de alguém,
+cantar junto e deixar o coração falar.
+
+</p>
+
+<div class="quote">
+
+Para quem já amou, ainda ama ou nunca
+deixou de sentir.
+
+</div>
+
+<a class="btn btn-green"
+href="https://open.spotify.com/artist/31kKDDhL8mE6h644z6Kdab"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg aria-hidden="true">
+<use href="#spotify"></use>
+</svg>
+
+Seguir no Spotify
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CHAMADA FINAL -->
+
+<section class="follow">
+
+<div class="eyebrow">
+
+ACOMPANHE OS LANÇAMENTOS
+
+</div>
+
+<h2>
+
+Leve a Rita
+<span class="gold">com você.</span>
+
+</h2>
+
+<div class="divider">✦</div>
+
+<p>
+
+Siga Rita Cabrita no Spotify, salve suas músicas
+favoritas e acompanhe os próximos lançamentos.
+
+</p>
+
+<a class="btn btn-green"
+href="https://open.spotify.com/artist/31kKDDhL8mE6h644z6Kdab"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg aria-hidden="true">
+<use href="#spotify"></use>
+</svg>
+
+Seguir Rita Cabrita
+
+</a>
+
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+<a href="#inicio">
+
+<img
+src="logorita.webp"
+alt="Rita Cabrita"
+class="footer-logo"
+loading="lazy">
+
+</a>
+
+<div class="footer-links">
+
+<a href="#inicio">Início</a>
+
+<a href="#musicas">Músicas</a>
+
+<a href="#sobre">Sobre</a>
+
+<a href="https://open.spotify.com/artist/31kKDDhL8mE6h644z6Kdab"
+target="_blank"
+rel="noopener noreferrer">
+
+Spotify
+
+</a>
+
+</div>
+
+<p>
+
+© 2026 Rita Cabrita.<br>
+Todos os direitos reservados.
+
+</p>
+
+</footer>
+
+</body>
+</html>
